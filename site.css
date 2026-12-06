@@ -25,7 +25,8 @@ html[lang="ko"] body {
     "Hiragino Sans", "Noto Sans JP", sans-serif;
   word-break: keep-all;
 }
-html[lang="ja"] body { line-break: strict; }
+/* 일본어는 단어(문절) 단위로 줄바꿈 — 크롬·안드로이드는 auto-phrase, 사파리는 주요 문장만 .nb로 묶음 */
+html[lang="ja"] body { line-break: strict; word-break: auto-phrase; }
 img { max-width: 100%; }
 
 /* 제목 글꼴 — 명조 */
