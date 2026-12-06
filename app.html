@@ -48,6 +48,7 @@
   <a class="btn" id="btn" href="/">kokoro.live</a>
   <p class="other" id="other"></p>
 </main>
+<script src="/lang.js"></script>
 <script src="/store.js"></script>
 <script>
 /* 링크 페이지(kokoro.live/app) — 인스타 프로필·광고·QR용.
@@ -57,7 +58,8 @@
   var K = window.Kokoro;
   var q = new URLSearchParams(location.search);
   var c = K.campaign('bio');
-  var ja = /^ja/i.test(navigator.language || '');
+  // 언어: 고른 적 있거나 브라우저 언어가 한국어면 한국어, 그 외는 일본어(lang.js)
+  var ja = (window.KokoroLang ? KokoroLang.pick() : null) !== 'ko';
 
   if (!K.isIOS && !K.isAndroid) {
     // PC — 소개 페이지 + QR 창. ?c= 는 그대로 넘겨 스토어 통계 경로를 유지한다.
