@@ -1,0 +1,110 @@
+:root {
+  --bg: #ffffff;
+  --ink: #111111;
+  --sub: #6b6b6b;
+  --line: #ececec;
+  --pink: #ec1e63;
+  --soft: #fdf0f4;
+  --cta: #111111;
+  --cta-ink: #ffffff;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Noto Sans JP", "Yu Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  line-height: 1.6;
+}
+html[lang="ko"] body {
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic",
+    "Hiragino Sans", "Noto Sans JP", sans-serif;
+  word-break: keep-all;
+}
+html[lang="ja"] body { line-break: strict; }
+img { max-width: 100%; }
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+
+/* 맨 위 */
+.top { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand .icon { width: 36px; height: 36px; }
+.brand .word { height: 15px; width: auto; }
+.lang { font-size: 14px; color: var(--sub); text-decoration: none; padding: 10px 0 10px 12px; }
+
+/* 첫 화면 */
+.hero { display: grid; gap: 32px; padding: 28px 0 36px; align-items: center; }
+.eyebrow { margin: 0 0 10px; font-size: 15px; font-weight: 700; color: var(--pink); }
+.hero h1 { margin: 0; font-size: 30px; line-height: 1.35; letter-spacing: -0.01em; }
+.hero h1 em { font-style: normal; color: var(--pink); }
+.lead { margin: 16px 0 0; font-size: 16px; color: var(--sub); }
+.cta-wrap { margin-top: 28px; }
+.cta {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 100%; max-width: 320px; height: 52px; padding: 0 24px;
+  border-radius: 14px; border: 0; cursor: pointer;
+  background: var(--cta); color: var(--cta-ink);
+  font: inherit; font-size: 16px; font-weight: 700; text-decoration: none;
+}
+.note { margin: 10px 0 0; font-size: 13px; color: var(--sub); }
+.hero-shot { display: none; }
+
+/* 특징 */
+section { padding: 8px 0 40px; }
+h2 { margin: 0 0 16px; font-size: 22px; line-height: 1.4; }
+.features { display: grid; gap: 12px; }
+.feature { background: var(--soft); border-radius: 18px; padding: 20px; }
+.feature h3 { margin: 0; font-size: 17px; }
+.feature p { margin: 6px 0 0; font-size: 15px; color: var(--sub); }
+
+/* 앱 화면 — 폰은 옆으로 넘기기 */
+.gallery {
+  display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+  margin: 0 -16px; padding: 0 16px 8px; scrollbar-width: none;
+}
+.gallery::-webkit-scrollbar { display: none; }
+.gallery img {
+  flex: 0 0 auto; width: 200px; height: auto; aspect-ratio: 540 / 1173;
+  border-radius: 16px; scroll-snap-align: start; background: var(--soft);
+}
+
+/* 마지막 */
+.closing { text-align: center; padding: 24px 0 56px; }
+.closing .title { margin: 0 0 20px; font-size: 22px; font-weight: 700; line-height: 1.4; }
+
+footer { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 13px; color: var(--sub); }
+footer p { margin: 4px 0; }
+footer a { color: var(--sub); }
+
+/* PC: QR 창 */
+dialog.get { border: 0; padding: 0; border-radius: 20px; width: min(360px, calc(100% - 32px)); outline: none; }
+dialog.get::backdrop { background: rgba(0, 0, 0, 0.4); }
+.sheet { padding: 28px 24px 16px; text-align: center; }
+.sheet h2 { margin: 0; font-size: 19px; }
+.sheet p { margin: 8px 0 0; font-size: 14px; color: var(--sub); }
+.sheet .qr { display: block; width: 184px; height: 184px; margin: 18px auto; }
+.stores { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.store {
+  display: flex; align-items: center; justify-content: center; height: 46px;
+  border: 1px solid var(--line); border-radius: 12px;
+  color: var(--ink); font-size: 15px; font-weight: 600; text-decoration: none;
+}
+.close { margin-top: 8px; padding: 12px; border: 0; background: none; color: var(--sub); font: inherit; font-size: 14px; cursor: pointer; }
+
+@media (min-width: 760px) {
+  .hero { grid-template-columns: 1.15fr 0.85fr; gap: 48px; padding: 56px 0 72px; }
+  .hero h1 { font-size: 44px; }
+  .lead { font-size: 17px; }
+  .cta { width: auto; min-width: 260px; }
+  .hero-shot { display: block; }
+  .hero-shot img { display: block; width: 100%; max-width: 330px; margin: 0 auto; border-radius: 24px; box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08); }
+  .features { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .gallery { margin: 0; padding: 0; overflow: visible; }
+  .gallery img { width: calc((100% - 48px) / 5); }
+  h2 { font-size: 26px; }
+  .closing .title { font-size: 26px; }
+}
