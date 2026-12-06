@@ -20,6 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&display=swap">
 <link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">
 {
@@ -45,64 +48,50 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="/ko/" aria-label="코코로">
-      <img class="icon" src="/icon-512.png" alt="">
-      <img class="word" src="/wordmark.png" alt="KOKORO">
-    </a>
-    <a class="lang" href="/" hreflang="ja" lang="ja">日本語</a>
+    <a class="brand" href="/ko/" aria-label="코코로"><img class="word" src="/wordmark.png" width="91" height="20" alt="KOKORO"></a>
+    <div class="top-right">
+      <a class="lang" href="/" hreflang="ja" lang="ja">日本語</a>
+      <a class="pill" href="/app?c=web" data-download>다운로드</a>
+    </div>
   </header>
 
   <main>
     <div class="hero">
       <div>
-        <p class="eyebrow">코코로</p>
-        <h1>일본 사람과 만나는,<br><em>한일 매칭</em> 앱</h1>
-        <p class="lead">번역 채팅이 있어서 일본어를 몰라도 괜찮아요.<br>공통점으로 자연스럽게 대화가 시작돼요.</p>
+        <p class="kicker">일본 사람과 만나는, 한일 매칭 앱</p>
+        <h1 class="serif">말이 달라도,<br><em>마음</em>은 통하니까.</h1>
+        <p class="lead">번역 채팅이 있어서 일본어를 몰라도 괜찮아요.<br class="pc">공통점으로 자연스럽게 대화가 시작돼요.</p>
         <div class="cta-wrap">
           <a class="cta" href="/app?c=web" data-download>무료로 다운로드</a>
           <p class="note">iPhone·Android 지원</p>
         </div>
       </div>
-      <div class="hero-shot">
-        <img src="/shots/ko_01_popup.webp" width="540" height="1173" alt="매칭 성공 화면">
+
+      <div class="chat" role="img" aria-label="번역 채팅 예시">
+        <div class="chat-head" aria-hidden="true">
+          <span class="avatar"></span>
+          <span class="who"><b>유이</b><span>도쿄 · <span class="badge">본인 인증 완료</span></span></span>
+        </div>
+        <div class="common" aria-hidden="true">공통점 <span class="chip">카페 투어</span><span class="chip">여행</span><span class="chip">영화</span></div>
+        <div class="msg them" lang="ja">はじめまして！私もカフェ巡りが好きです。<span class="tr" lang="ko"><i>번역</i>처음 뵙겠습니다! 저도 카페 투어 좋아해요.</span></div>
+        <div class="msg me">반가워요! 추천하는 카페 있어요?</div>
+        <div class="msg them" lang="ja">下北沢に雰囲気のいいお店がありますよ。<span class="tr" lang="ko"><i>번역</i>시모키타자와에 분위기 좋은 가게가 있어요.</span></div>
       </div>
     </div>
 
     <section>
-      <h2>코코로에서 할 수 있는 것</h2>
-      <div class="features">
-        <div class="feature">
-          <h3>번역 채팅</h3>
-          <p>일본어 메시지도 한국어로 바로 이해해요. 언어 걱정 없이 대화하세요.</p>
-        </div>
-        <div class="feature">
-          <h3>공통점이 한눈에</h3>
-          <p>가치관과 취미의 공통점으로 첫마디를 쉽게 찾을 수 있어요.</p>
-        </div>
-        <div class="feature">
-          <h3>본인 인증 배지</h3>
-          <p>본인 인증을 마친 분의 프로필에는 배지가 표시돼요.</p>
-        </div>
-        <div class="feature">
-          <h3>지역 골라서 만나기</h3>
-          <p>도쿄, 오사카… 만나고 싶은 지역에 사는 분을 소개해요.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>앱 화면</h2>
-      <div class="gallery">
-        <img src="/shots/ko_01_popup.webp" width="540" height="1173" loading="lazy" alt="매칭 성공">
-        <img src="/shots/ko_02_chat.webp" width="540" height="1173" loading="lazy" alt="번역 채팅">
-        <img src="/shots/ko_03_common.webp" width="540" height="1173" loading="lazy" alt="공통점">
-        <img src="/shots/ko_04_region.webp" width="540" height="1173" loading="lazy" alt="지역 골라서 만나기">
-        <img src="/shots/ko_05_hobby.webp" width="540" height="1173" loading="lazy" alt="취미와 MBTI">
-      </div>
+      <h2 class="serif">코코로에서 할 수 있는 것</h2>
+      <ol class="points">
+        <li class="point"><span class="num serif">01</span><h3 class="serif">번역 채팅</h3><p>일본어 메시지도 한국어로 바로 이해해요. 언어 걱정 없이 대화하세요.</p></li>
+        <li class="point"><span class="num serif">02</span><h3 class="serif">공통점이 한눈에</h3><p>가치관과 취미의 공통점으로 첫마디를 쉽게 찾을 수 있어요.</p></li>
+        <li class="point"><span class="num serif">03</span><h3 class="serif">본인 인증 배지</h3><p>본인 인증을 마친 분의 프로필에는 배지가 표시돼요.</p></li>
+        <li class="point"><span class="num serif">04</span><h3 class="serif">지역 골라서 만나기</h3><p>도쿄, 오사카… 만나고 싶은 지역에 사는 분을 소개해요.</p></li>
+      </ol>
     </section>
 
     <div class="closing">
-      <p class="title">코코로에서 새로운 인연을 만나 보세요</p>
+      <img class="app-icon" src="/icon-512.png" width="72" height="72" alt="">
+      <p class="title serif"><span class="nb">첫 일본인 친구도,</span><br><span class="nb">진지한 인연도.</span></p>
       <a class="cta" href="/app?c=web" data-download>무료로 다운로드</a>
     </div>
   </main>

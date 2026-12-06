@@ -20,6 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;600&display=swap">
 <link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">
 {
@@ -45,64 +48,50 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="/" aria-label="ココロ">
-      <img class="icon" src="/icon-512.png" alt="">
-      <img class="word" src="/wordmark.png" alt="KOKORO">
-    </a>
-    <a class="lang" href="/ko/" hreflang="ko" lang="ko">한국어</a>
+    <a class="brand" href="/" aria-label="ココロ"><img class="word" src="/wordmark.png" width="91" height="20" alt="KOKORO"></a>
+    <div class="top-right">
+      <a class="lang" href="/ko/" hreflang="ko" lang="ko">한국어</a>
+      <a class="pill" href="/app?c=web" data-download>ダウンロード</a>
+    </div>
   </header>
 
   <main>
     <div class="hero">
       <div>
-        <p class="eyebrow">ココロ</p>
-        <h1>韓国の人と出会える、<br><em>日韓マッチング</em>アプリ</h1>
-        <p class="lead">翻訳つきのチャットで、韓国語がわからなくても大丈夫。<br>共通点から、自然に会話がはじまります。</p>
+        <p class="kicker">韓国の人と出会える、日韓マッチングアプリ</p>
+        <h1 class="serif">言葉がちがっても、<br><em>ココロ</em>はつながる。</h1>
+        <p class="lead">翻訳つきのチャットで、韓国語がわからなくても大丈夫。<br class="pc">共通点から、自然に会話がはじまります。</p>
         <div class="cta-wrap">
           <a class="cta" href="/app?c=web" data-download>無料でダウンロード</a>
           <p class="note">iPhone・Android 対応</p>
         </div>
       </div>
-      <div class="hero-shot">
-        <img src="/shots/ja_01_popup.webp" width="540" height="1173" alt="マッチング成立の画面">
+
+      <div class="chat" role="img" aria-label="翻訳つきチャットの例">
+        <div class="chat-head" aria-hidden="true">
+          <span class="avatar"></span>
+          <span class="who"><b>ミンジュン</b><span>ソウル · <span class="badge">本人確認済み</span></span></span>
+        </div>
+        <div class="common" aria-hidden="true">共通点 <span class="chip">カフェ巡り</span><span class="chip">旅行</span><span class="chip">映画</span></div>
+        <div class="msg them" lang="ko">처음 뵙겠습니다! 저도 카페 투어 좋아해요.<span class="tr" lang="ja"><i>翻訳</i>はじめまして！私もカフェ巡りが好きです。</span></div>
+        <div class="msg me">うれしい！おすすめのカフェはありますか？</div>
+        <div class="msg them" lang="ko">성수동에 분위기 좋은 곳이 있어요.<span class="tr" lang="ja"><i>翻訳</i>聖水洞に雰囲気のいいお店がありますよ。</span></div>
       </div>
     </div>
 
     <section>
-      <h2>ココロでできること</h2>
-      <div class="features">
-        <div class="feature">
-          <h3>翻訳つきチャット</h3>
-          <p>韓国語のメッセージも、日本語ですぐわかる。言葉の壁を気にせず話せます。</p>
-        </div>
-        <div class="feature">
-          <h3>共通点がひと目でわかる</h3>
-          <p>価値観や趣味の共通点から、最初のひとことが見つかります。</p>
-        </div>
-        <div class="feature">
-          <h3>本人確認バッジ</h3>
-          <p>本人確認を済ませた方のプロフィールには、バッジが表示されます。</p>
-        </div>
-        <div class="feature">
-          <h3>地域を選んで出会える</h3>
-          <p>ソウル、釜山… 会いたい地域に住む方をご紹介します。</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>アプリの画面</h2>
-      <div class="gallery">
-        <img src="/shots/ja_01_popup.webp" width="540" height="1173" loading="lazy" alt="マッチング成立">
-        <img src="/shots/ja_02_chat.webp" width="540" height="1173" loading="lazy" alt="翻訳つきチャット">
-        <img src="/shots/ja_03_common.webp" width="540" height="1173" loading="lazy" alt="共通点">
-        <img src="/shots/ja_04_region.webp" width="540" height="1173" loading="lazy" alt="地域を選んで出会う">
-        <img src="/shots/ja_05_hobby.webp" width="540" height="1173" loading="lazy" alt="趣味とMBTI">
-      </div>
+      <h2 class="serif">ココロでできること</h2>
+      <ol class="points">
+        <li class="point"><span class="num serif">01</span><h3 class="serif">翻訳つきチャット</h3><p>韓国語のメッセージも、日本語ですぐわかる。言葉の壁を気にせず話せます。</p></li>
+        <li class="point"><span class="num serif">02</span><h3 class="serif">共通点がひと目でわかる</h3><p>価値観や趣味の共通点から、最初のひとことが見つかります。</p></li>
+        <li class="point"><span class="num serif">03</span><h3 class="serif">本人確認バッジ</h3><p>本人確認を済ませた方のプロフィールには、バッジが表示されます。</p></li>
+        <li class="point"><span class="num serif">04</span><h3 class="serif">地域を選んで出会える</h3><p>ソウル、釜山… 会いたい地域に住む方をご紹介します。</p></li>
+      </ol>
     </section>
 
     <div class="closing">
-      <p class="title">ココロで、新しい出会いを。</p>
+      <img class="app-icon" src="/icon-512.png" width="72" height="72" alt="">
+      <p class="title serif"><span class="nb">はじめての韓国の友だちも、</span><br><span class="nb">真剣な出会いも。</span></p>
       <a class="cta" href="/app?c=web" data-download>無料でダウンロード</a>
     </div>
   </main>
