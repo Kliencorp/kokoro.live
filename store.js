@@ -8,7 +8,7 @@
   var APP_ID = '6762546897';
   var PKG = 'ai.klien.kokoroapp';
   // App Store Connect > 앱 분석 > 캠페인 링크의 pt 값. 비어 있으면 캠페인 표시 없이 그냥 이동.
-  var APPLE_PT = '';
+  var APPLE_PT = '122529142'; // 12/6 App Store Connect 캠페인 링크에서 받음(공개 값, 모든 캠페인 공통)
 
   var ua = navigator.userAgent || '';
   var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
