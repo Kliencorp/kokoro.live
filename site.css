@@ -103,7 +103,10 @@ h2 { margin: 0 0 20px; font-size: 26px; font-weight: 600; line-height: 1.4; lett
 
 footer { border-top: 1px solid var(--line); padding: 36px 0 52px; font-size: 13px; color: var(--sub); }
 footer p { margin: 0; }
-.foot-brand { display: inline-block; margin: 0 0 18px; }
+.foot-top { display: flex; align-items: center; justify-content: space-between; margin: 0 0 18px; }
+.foot-brand { display: inline-block; }
+.foot-sns { display: inline-flex; padding: 6px; margin: -6px -6px -6px 0; color: var(--ink); }
+.foot-sns:hover { color: var(--pink); }
 .foot-brand img { display: block; height: 16px; width: auto; }
 .foot-links { display: flex; flex-wrap: wrap; align-items: center; row-gap: 4px; margin: 0 0 16px; }
 .foot-links.sub { margin-bottom: 8px; }
