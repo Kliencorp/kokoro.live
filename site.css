@@ -104,6 +104,21 @@ h2 { margin: 0 0 20px; font-size: 26px; font-weight: 600; line-height: 1.4; lett
 footer { border-top: 1px solid var(--line); padding: 24px 0 44px; font-size: 13px; color: var(--sub); }
 footer p { margin: 4px 0; }
 footer a { color: var(--sub); }
+footer .foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 14px; }
+footer .company { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; margin: 0 0 14px; }
+footer .company dd { margin: 0; }
+
+/* 이용약관(영문) — /terms */
+.doc { max-width: 720px; margin: 8px auto 56px; }
+.doc h1 { font-size: 28px; margin: 16px 0 4px; }
+.doc .meta { color: var(--sub); font-size: 14px; margin: 0 0 6px; }
+.doc .note { color: var(--sub); font-size: 13px; margin: 0 0 28px; }
+.doc h2 { font-size: 17px; margin: 32px 0 8px; }
+.doc p, .doc li { font-size: 15px; }
+.doc ol, .doc ul { padding-left: 22px; margin: 6px 0; }
+.doc ol > li { margin: 6px 0; }
+.doc ul { list-style: disc; }
+.doc a { color: var(--ink); }
 
 /* PC: QR 창 */
 dialog.get { border: 0; padding: 0; border-radius: 24px; width: min(360px, calc(100% - 32px)); outline: none; }
