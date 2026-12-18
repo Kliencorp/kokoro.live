@@ -14,8 +14,26 @@
   </url>
   <url>
     <loc>https://kokoro.live/safety</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kokoro.live/safety"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kokoro.live/ko/safety"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kokoro.live/safety"/>
+  </url>
+  <url>
+    <loc>https://kokoro.live/ko/safety</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kokoro.live/safety"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kokoro.live/ko/safety"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kokoro.live/safety"/>
   </url>
   <url>
     <loc>https://kokoro.live/faq</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kokoro.live/faq"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kokoro.live/ko/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kokoro.live/faq"/>
+  </url>
+  <url>
+    <loc>https://kokoro.live/ko/faq</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kokoro.live/faq"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kokoro.live/ko/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kokoro.live/faq"/>
   </url>
 </urlset>

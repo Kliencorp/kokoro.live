@@ -106,7 +106,7 @@ footer p { margin: 0; }
 .foot-brand { display: inline-block; margin: 0 0 18px; }
 .foot-brand img { display: block; height: 16px; width: auto; }
 .foot-links { display: flex; flex-wrap: wrap; align-items: center; row-gap: 4px; margin: 0 0 16px; }
-.foot-links.ja { margin-bottom: 8px; }
+.foot-links.sub { margin-bottom: 8px; }
 .foot-links a { color: var(--ink); text-decoration: none; font-weight: 500; }
 .foot-links a:hover { text-decoration: underline; }
 .foot-links a + a::before { content: "·"; color: #c9c4bd; margin: 0 10px; font-weight: 400; }

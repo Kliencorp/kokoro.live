@@ -3,6 +3,7 @@
  *  - 소개 페이지(<html data-page-lang>)는 원하는 언어가 다르면 그 언어 페이지로 바로 넘긴다(?c=·#get 유지).
  *  - 일본어·한국어가 아닌 브라우저(검색 로봇 포함)는 넘기지 않는다.
  *  - ?lang=ja|ko 로 강제할 수 있고, 그 선택은 저장된다.
+ *  - 하위 페이지는 <html data-alt-ko="/ko/safety">처럼 짝 페이지를 적어 두면 그리로 간다(없으면 / 또는 /ko/).
  */
 (function (w) {
   'use strict';
@@ -35,7 +36,8 @@
 
   var want = pick();
   if (want && want !== here) {
-    location.replace((want === 'ko' ? '/ko/' : '/') + location.search + location.hash);
+    var alt = document.documentElement.getAttribute('data-alt-' + want);
+    location.replace((alt || (want === 'ko' ? '/ko/' : '/')) + location.search + location.hash);
     return;
   }
 
