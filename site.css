@@ -101,12 +101,17 @@ h2 { margin: 0 0 20px; font-size: 26px; font-weight: 600; line-height: 1.4; lett
 .closing .title { margin: 0 0 24px; font-size: 22px; font-weight: 600; line-height: 1.5; }
 .nb { display: inline-block; }
 
-footer { border-top: 1px solid var(--line); padding: 24px 0 44px; font-size: 13px; color: var(--sub); }
-footer p { margin: 4px 0; }
-footer a { color: var(--sub); }
-footer .foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 14px; }
-footer .company { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; margin: 0 0 14px; }
-footer .company dd { margin: 0; }
+footer { border-top: 1px solid var(--line); padding: 36px 0 52px; font-size: 13px; color: var(--sub); }
+footer p { margin: 0; }
+.foot-brand { display: inline-block; margin: 0 0 18px; }
+.foot-brand img { display: block; height: 16px; width: auto; }
+.foot-links { display: flex; flex-wrap: wrap; align-items: center; row-gap: 4px; margin: 0 0 16px; }
+.foot-links a { color: var(--ink); text-decoration: none; font-weight: 500; }
+.foot-links a:hover { text-decoration: underline; }
+.foot-links a + a::before { content: "·"; color: #c9c4bd; margin: 0 10px; font-weight: 400; }
+.foot-info { font-size: 12px; line-height: 1.75; }
+.foot-info + .foot-info { margin-top: 6px; }
+.foot-copy { font-size: 12px; margin-top: 14px; color: #a39d96; }
 
 /* 이용약관(영문) — /terms */
 .doc { max-width: 720px; margin: 8px auto 56px; }
