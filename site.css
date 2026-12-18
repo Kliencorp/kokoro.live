@@ -104,7 +104,8 @@ h2 { margin: 0 0 20px; font-size: 26px; font-weight: 600; line-height: 1.4; lett
 footer { border-top: 1px solid var(--line); padding: 36px 0 52px; font-size: 13px; color: var(--sub); }
 footer p { margin: 0; }
 .foot-brand { display: inline-block; margin: 0 0 18px; }
-.foot-ig { display: inline-flex; align-items: center; gap: 8px; margin: 2px 0 18px; color: var(--ink); font-size: 13px; font-weight: 500; text-decoration: none; }
+/* 링크 줄 바로 밑 한 줄 — 위 링크 줄과 같은 높이·간격(8px) */
+.foot-ig { display: flex; width: fit-content; align-items: center; gap: 6px; margin: -8px 0 16px; color: var(--ink); font-size: 13px; font-weight: 500; text-decoration: none; }
 .foot-ig svg { display: block; flex: 0 0 auto; }
 .foot-ig:hover span { text-decoration: underline; }
 .foot-brand img { display: block; height: 16px; width: auto; }
