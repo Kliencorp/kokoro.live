@@ -32,8 +32,9 @@
   function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
 
   // 소개 페이지: [data-download] 버튼 — 폰이면 그 폰의 스토어로, PC면 QR 창(#get).
-  function bindLanding(lang) {
-    var c = campaign('web');
+  // page: 주소에 ?c= 가 없을 때 쓰는 캠페인 이름(안심 페이지 'safety', 질문 페이지 'faq'). 없으면 'web'.
+  function bindLanding(lang, page) {
+    var c = campaign(page || 'web');
     var ios = iosUrl(c, lang);
     var play = playUrl(c);
     var dlg = document.getElementById('get');
